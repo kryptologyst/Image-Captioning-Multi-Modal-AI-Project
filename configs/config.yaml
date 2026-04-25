@@ -1,0 +1,28 @@
+# @package _global_
+defaults:
+  - model: blip_base
+  - train: default
+  - eval: default
+  - demo: streamlit
+
+# Global settings
+seed: 42
+device: auto  # auto, cuda, mps, cpu
+mixed_precision: true
+compile_model: false
+
+# Paths
+data_dir: data
+output_dir: outputs
+checkpoint_dir: checkpoints
+log_dir: logs
+
+# Logging
+log_level: INFO
+use_wandb: false
+wandb_project: image-captioning-mm
+
+# Safety and ethics
+safety_filters: true
+content_warning: true
+max_caption_length: 100

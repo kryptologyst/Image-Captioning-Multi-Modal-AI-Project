@@ -1,0 +1,24 @@
+# @package eval
+_target_: src.evaluation.evaluator.CaptioningEvaluator
+
+# Evaluation metrics
+metrics:
+  - cider
+  - bleu
+  - meteor
+  - rouge
+  - bert_score
+
+# Dataset settings
+test_split: test
+batch_size: 32
+num_workers: 4
+
+# Output settings
+save_predictions: true
+save_attention_maps: true
+output_format: json
+
+# Visualization
+generate_samples: 10
+attention_threshold: 0.1

@@ -1,0 +1,19 @@
+# @package demo
+_target_: demo.streamlit_app.create_app
+
+# Demo settings
+title: "Image Captioning Demo"
+description: "Generate captions for images using state-of-the-art vision-language models"
+
+# Model settings
+default_model: blip_base
+show_attention: true
+max_file_size: 10  # MB
+
+# UI settings
+theme: light
+sidebar_width: 300
+
+# Safety settings
+enable_safety_filters: true
+show_content_warnings: true
